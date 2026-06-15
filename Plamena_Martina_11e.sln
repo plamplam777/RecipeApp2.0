@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RecipeApp", "RecipeApp\RecipeApp.csproj", "{44A850AD-D6D3-4703-956A-FF848CBDC393}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RecipeApp.Test", "RecipeApp.Test\RecipeApp.Test.csproj", "{7D287143-F75D-4F99-8646-4258A8925F27}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{44A850AD-D6D3-4703-956A-FF848CBDC393}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{44A850AD-D6D3-4703-956A-FF848CBDC393}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{44A850AD-D6D3-4703-956A-FF848CBDC393}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{44A850AD-D6D3-4703-956A-FF848CBDC393}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7D287143-F75D-4F99-8646-4258A8925F27}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7D287143-F75D-4F99-8646-4258A8925F27}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7D287143-F75D-4F99-8646-4258A8925F27}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7D287143-F75D-4F99-8646-4258A8925F27}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C9C8D5A0-700C-4AF0-AE71-F92D72CFDE01}
+	EndGlobalSection
+EndGlobal
